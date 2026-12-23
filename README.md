@@ -10,7 +10,7 @@
 
 ---
 
-<img src="images/calendar-windows.png" width="100%" alt="Скриншот однодневного календаря AutoService для Windows">
+<img src="images/calendar-windows.png?v=original" width="100%" alt="Скриншот однодневного календаря AutoService для Windows">
 
 AutoService — календарь визитов, карточки клиентов, склад и отчёты для автосервиса с облачной синхронизацией.
 
