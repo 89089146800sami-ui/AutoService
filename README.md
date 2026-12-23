@@ -4,7 +4,7 @@
 <h1 align="center">AutoService</h1>
 <p align="center">Единое рабочее пространство автосервиса · Windows / Android / iOS</p>
 <p align="center">
-  <a href="https://github.com/89089146800sami-ui/AutoService/releases"><img src="https://img.shields.io/badge/Windows-скачать%20релиз-176c69?style=for-the-badge" alt="Скачать Windows"></a>
+  <a href="https://github.com/89089146800sami-ui/AutoService/raw/main/downloads/AutoService-0.7.1-final-Windows.zip"><img src="https://img.shields.io/badge/Windows-скачать%20релиз-176c69?style=for-the-badge" alt="Скачать Windows"></a>
   <a href="https://autoservice-app.ru"><img src="https://img.shields.io/badge/Мобильная%20версия-176c69?style=for-the-badge" alt="Открыть веб-приложение"></a>
 </p>
 
