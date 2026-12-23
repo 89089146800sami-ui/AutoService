@@ -29,13 +29,3 @@ AutoService — календарь визитов, карточки клиент
 **Windows** — готовые сборки размещаются в разделе [Releases](https://github.com/89089146800sami-ui/AutoService/releases). Требуется Windows 10/11 x64 и [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0). Распакуйте архив и запустите AutoService.exe.
 
 **Android и iOS** — откройте [autoservice-app.ru](https://autoservice-app.ru) и используйте «Добавить на главный экран» в браузере.
-
-## Исходный код
-
-Полная сборка исходников хранится в приватном репозитории [AutoService-Source](https://github.com/89089146800sami-ui/AutoService-Source).
-
-## 0.7.1
-
-- календарь Windows при запуске открывается на текущем дне
-- обновлена таблица вкладки «Записи»
-- мобильный интерфейс использует однодневную часовую сетку
