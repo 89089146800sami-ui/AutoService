@@ -11,6 +11,7 @@
 ---
 
 <img src="images/calendar-windows.png?v=original" width="100%" alt="Скриншот однодневного календаря AutoService для Windows">
+фото: версия 0.7.1
 
 AutoService — календарь визитов, карточки клиентов, склад и отчёты для автосервиса с облачной синхронизацией.
 
